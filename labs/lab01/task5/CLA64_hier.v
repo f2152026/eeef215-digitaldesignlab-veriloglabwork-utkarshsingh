@@ -54,6 +54,8 @@ module cla64_hier(
   and #(2) (g2, a[2], b[2]);
   and #(2) (g3, a[3], b[3]);
 
+
+
    // ---- internal carries c1..c3 (identical to cla4.v) ----
   and #(2) (t1_0, p0, cin);
   or  #(2) (c1, g0, t1_0);
